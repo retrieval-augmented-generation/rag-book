@@ -9,8 +9,8 @@ This repository contains the code and document corpus for the book *Retrieval-Au
 ## Quick Start
 
 ```bash
-git clone https://github.com/retrieval-augmented-generation/retrieval-augmented-generation-book.git
-cd retrieval-augmented-generation-book
+git clone https://github.com/retrieval-augmented-generation/rag-book.git
+cd rag-book
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
